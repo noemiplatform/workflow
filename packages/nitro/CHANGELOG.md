@@ -1,5 +1,14 @@
 # @workflow/nitro
 
+## 4.0.1-beta.46
+
+### Patch Changes
+
+- Updated dependencies [[`0b5cc48`](https://github.com/vercel/workflow/commit/0b5cc4814094ecb8ec5be8eb5339c04d97b55c8b), [`4966b72`](https://github.com/vercel/workflow/commit/4966b728a8c8ac339fd98ed91af222f406479fae), [`b16a682`](https://github.com/vercel/workflow/commit/b16a6828af36a2d5adb38fb6a6d1253657001ac8), [`bd8116d`](https://github.com/vercel/workflow/commit/bd8116d40bf8d662537bf015d2861f6d1768d69e)]:
+  - @workflow/builders@4.0.1-beta.42
+  - @workflow/core@4.0.1-beta.42
+  - @workflow/vite@4.0.0-beta.2
+
 ## 4.0.1-beta.45
 
 ### Patch Changes

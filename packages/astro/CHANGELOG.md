@@ -1,5 +1,13 @@
 # @workflow/astro
 
+## 4.0.0-beta.25
+
+### Patch Changes
+
+- Updated dependencies [[`0b5cc48`](https://github.com/vercel/workflow/commit/0b5cc4814094ecb8ec5be8eb5339c04d97b55c8b)]:
+  - @workflow/builders@4.0.1-beta.42
+  - @workflow/vite@4.0.0-beta.2
+
 ## 4.0.0-beta.24
 
 ### Patch Changes
