@@ -27,7 +27,7 @@
     "workflow": "workspace:*",
     "@workflow/world": "workspace:*",
     "chalk": "5.6.2",
-    "hono": "4.9.10",
+    "hono": "4.12.18",
     "jsonlines": "0.1.1",
     "zod": "catalog:"
   },
